@@ -1,0 +1,19 @@
+TPS1685 Deleted!
+
+Eprom Deleted!
+
+ECB/ECB_spiflash_eprom_unix
+get code base: file:/mnt/c/Users/rohitm/Downloads/circuitsim/src/backend/tests/
+Backend Loaded!
+Server listening on UNIX /tmp/backendio...
+Created SPI pthread for port: 4444!
+SPI Connect 4444...
+[4444] SPI Connected successfully!
+Setting ptx_index 0 ping_index 0 for port_index 0 dev index 0Created I2C pthread for port: 1!
+Loaded eprom! bus index: 0, index: 0
+[I2C] Connecting to unix socket /tmp/i2c0...
+[I2C] Connected successfully!
+Connection accepted on UNIX /tmp/backendio
+CMD: "i2c 0 0 read 0 /mnt/c/Users/rohitm/Downloads/circuitsim/src/backend/tests/config/epromcpyAtoB_cfg.bin"
+set SPI pcs: port: 0, dev: 0, spi_index: 0, pcs_index: 0
+CMD: "i2c 0 0 dump 4096 40 /mnt/c/Users/rohitm/Downloads/circuitsim/src/backend/tests/config/epromcpyAtoB_cfg_dump.bin"
